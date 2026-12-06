@@ -1,0 +1,439 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>The Chair — Case Study · Charissa Myandra</title>
+<meta name="description" content="Not clean. Not dirty. Just The Chair. A mobile app concept that helps young adults decide whether worn clothes need washing or can be worn again.">
+<meta property="og:title" content="The Chair — Case Study · Charissa Myandra">
+<meta property="og:description" content="A mobile app concept that turns the in-between clothes pile into a simple wash-or-keep decision.">
+<meta property="og:image" content="assets/thechair-flow-poster.webp">
+<meta name="theme-color" content="#000000">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Sue+Ellen+Francisco&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:ital,wght@0,400;0,500;1,400&amp;display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#000}
+h1,h2,h3,h4,p,dl,dd,dt,ul,li{margin:0;padding:0}
+ul{list-style:none}
+a{color:inherit;text-decoration:none}
+a:hover{opacity:.6}
+em{font-style:italic}
+.picker{display:grid;grid-template-columns:repeat(8,minmax(0,1fr));gap:20px 12px}
+@media(max-width:900px){.picker{grid-template-columns:repeat(4,minmax(0,1fr))}}
+mark{background:transparent;color:#ffb976;outline:1px dashed #ffb976;outline-offset:2px;border-radius:4px;padding:0 4px}
+.hz-g{position:absolute}
+.hz-play .hz-g{animation:hz-sway-a 7s ease-in-out infinite alternate}
+.hz-play .hz-g2{animation-name:hz-sway-b}
+.hz-play .hz-tee{transform-origin:0% 50%;animation-duration:7s;animation-delay:-1.5s}
+.hz-play .hz-skirt{transform-origin:0% 50%;animation-duration:8.5s;animation-delay:-4s}
+.hz-play .hz-pants{transform-origin:100% 50%;animation-duration:9s;animation-delay:-3s}
+.hz-play .hz-cardigan{transform-origin:100% 50%;animation-duration:6.5s;animation-delay:-5s}
+.hz-play .hz-p{animation:hz-rise 1.3s cubic-bezier(.16,1,.3,1) both}
+.hz-play .hz-eval{animation-delay:.2s}
+.hz-play .hz-sel{animation-delay:.6s}
+.hz-play .hz-home{animation-delay:1s}
+@keyframes hz-rise{from{transform:translateY(125%)}to{transform:translateY(0)}}
+@keyframes hz-sway-a{from{transform:translate(0,0) rotate(-1.2deg)}to{transform:translate(3px,-7px) rotate(1.2deg)}}
+@keyframes hz-sway-b{from{transform:translate(0,-5px) rotate(1deg)}to{transform:translate(-3px,5px) rotate(-1.2deg)}}
+@media (prefers-reduced-motion:reduce){.hz-play .hz-g,.hz-play .hz-p{animation:none}}
+.vd-row{cursor:pointer;opacity:.42;border:1px solid #232323;border-radius:20px;padding:28px 32px;background:transparent;transition:opacity .35s,background .35s,border-color .35s}
+.vd-row.on{opacity:1;background:#111;border-color:#3a3a3a}
+.vd-row:hover{opacity:.8}
+.vd-row.on:hover{opacity:1}
+.vd-row:focus-visible{outline:2px solid #d6d6d6;outline-offset:3px}
+
+/* static-site layer: the 1280 design, made to hold up on smaller screens */
+html{scroll-behavior:smooth}
+body{background:#000;color:#fff;font-family:'Instrument Sans',system-ui,sans-serif;font-weight:300;overflow-x:hidden}
+.page{width:100%;max-width:1280px;margin:0 auto;overflow:hidden}
+img,video{max-width:100%}
+.page footer p[aria-hidden]{font-size:min(23vw,294px)!important}
+
+@media(max-width:900px){
+  .page [style*="grid-template-columns:repeat(4"]{grid-template-columns:repeat(2,minmax(0,1fr))!important}
+}
+@media(max-width:760px){
+  .page section{padding-top:96px!important}
+  .page [style*="flex:1 1 3"],.page [style*="flex:1 1 4"],.page [style*="flex:2 1 4"]{flex-basis:100%!important}
+  .page [style*="flex:0 0 min(46%,420px)"]{flex:1 1 120px!important}
+  .page div,.page section,.page article{min-width:0}
+  .page h1,.page h2,.page h3,.page h4,.page p{overflow-wrap:break-word}
+  .vd-row{padding:20px 22px!important}
+}
+@media(max-width:560px){
+  .page [style*="grid-template-columns:repeat(4"]{grid-template-columns:minmax(0,1fr)!important}
+  .picker{grid-template-columns:repeat(3,minmax(0,1fr))!important}
+}
+</style>
+</head>
+<body>
+<div class="page">
+<!-- NAV -->
+<header style="display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:12px;padding:16px">
+<a href="index.html" style="font-size:15px;font-weight:400;letter-spacing:.02em">CHARISSA MYANDRA</a>
+<nav style="display:flex;gap:28px;font-size:15px"><a href="index.html#work">Work</a><a href="index.html#about">About</a><a href="#contact">Contact</a></nav>
+</header>
+
+<!-- HERO -->
+<section id="top" style="padding:120px 16px 0">
+<div style="display:flex;flex-wrap:wrap;gap:32px 48px;align-items:flex-start">
+<div style="flex:1 1 460px">
+<a href="#summary" style="font-size:15px;text-decoration:underline;text-underline-offset:4px">Case Study</a>
+<h1 style="margin-top:14px;font-size:clamp(44px,6.2vw,92px);font-weight:300;line-height:1;letter-spacing:-.02em">Not clean. Not Dirty.<br>Just The Chair</h1>
+</div>
+<p style="flex:1 1 380px;font-size:19px;line-height:1.4;font-style:italic;color:#e6e6e6;max-width:640px">A mobile app that helps young adults decide whether their worn clothes need washing or can be worn again. It turns the familiar in-between pile into a simple wash-or-keep decision.</p>
+</div>
+<div class="hz hz-play" onclick="var e=this;e.classList.remove('hz-play');void e.offsetWidth;e.classList.add('hz-play')" style="margin-top:44px;position:relative;overflow:hidden;background:#f9f1de;border-radius:28px;aspect-ratio:16/9;cursor:pointer"><img src="assets/hero-bg.webp" alt="" draggable="false" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;pointer-events:none"><img class="hz-g hz-g1 hz-tee" src="assets/hero-tee.png" alt="" draggable="false" style="position:absolute;left:0.00%;top:4.47%;width:16.67%;height:auto;pointer-events:none"><img class="hz-g hz-g2 hz-skirt" src="assets/hero-skirt.png" alt="" draggable="false" style="position:absolute;left:0.00%;top:64.32%;width:11.94%;height:auto;pointer-events:none"><img class="hz-g hz-g1 hz-pants" src="assets/hero-pants.png" alt="" draggable="false" style="position:absolute;left:86.54%;top:0.00%;width:13.50%;height:auto;pointer-events:none"><img class="hz-g hz-g2 hz-cardigan" src="assets/hero-cardigan.png" alt="" draggable="false" style="position:absolute;left:81.96%;top:56.34%;width:18.03%;height:auto;pointer-events:none"><img class="hz-p hz-eval" src="assets/hero-evaluate.webp" alt="The Chair app, Evaluate screen with hours worn, environment and activity" draggable="false" style="position:absolute;left:20.11%;top:13.72%;width:31.87%;height:auto;pointer-events:none"><img class="hz-p hz-sel" src="assets/hero-select.webp" alt="The Chair app, Select clothes screen with a wardrobe rack" draggable="false" style="position:absolute;left:48.92%;top:13.57%;width:31.87%;height:auto;pointer-events:none"><img class="hz-p hz-home" src="assets/hero-home.webp" alt="The Chair app home screen with the illustrated chair" draggable="false" style="position:absolute;left:38.24%;top:5.59%;width:24.24%;height:auto;pointer-events:none"></div>
+</section>
+
+<!-- SUMMARY -->
+<section id="summary" style="padding:16px 16px 0;display:flex;flex-wrap:wrap;gap:16px">
+<div style="flex:1 1 420px;background:#111;border:1px solid #232323;border-radius:24px;padding:28px">
+<p style="margin:0 0 14px;font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:#8c8c8c">Project</p>
+<h2 style="font-size:28px;font-weight:400;line-height:1.2">The Chair <em style="font-weight:300;color:#9a9a9a">Mobile app · Product design</em></h2>
+<dl style="margin-top:36px;display:flex;flex-direction:column;gap:20px">
+<div><dt style="font-size:14px;font-weight:500">My role</dt><dd style="font-size:14px;color:#8c8c8c;margin-top:4px">UI &amp; Brand Designer</dd></div>
+<div><dt style="font-size:14px;font-weight:500">Team</dt><dd style="font-size:14px;color:#8c8c8c;margin-top:4px">5 people · 2 designers, 3 programmers</dd></div>
+<div><dt style="font-size:14px;font-weight:500">Partner</dt><dd style="font-size:14px;color:#8c8c8c;margin-top:4px">Jendranath (community collaboration)</dd></div>
+<div><dt style="font-size:14px;font-weight:500">Timeline</dt><dd style="font-size:14px;color:#8c8c8c;margin-top:4px">7 weeks |&nbsp; July - August 2026</dd></div>
+</dl>
+</div>
+<div style="flex:1.4 1 460px;background:#111;border:1px solid #232323;border-radius:24px;padding:28px;display:flex;flex-direction:column;gap:30px">
+<div><h3 style="font-size:22px;font-weight:400">Problem <em style="font-weight:300;color:#9a9a9a">Overwashing, underwashing</em></h3><p style="margin-top:8px;font-size:15px;line-height:1.5;color:#b8b8b8;max-width:560px">People often overwash or underwash clothes because deciding what needs washing involves too many factors.</p></div>
+<div><h3 style="font-size:22px;font-weight:400">Solution <em style="font-weight:300;color:#9a9a9a">A clear verdict</em></h3><p style="margin-top:8px;font-size:15px;line-height:1.5;color:#b8b8b8;max-width:560px">Use garment details, wear time, activity and environment to return a clear wash-or-keep verdict.</p></div>
+<div><h3 style="font-size:22px;font-weight:400">Outcome <em style="font-weight:300;color:#9a9a9a">A concept, shown</em></h3><p style="margin-top:8px;font-size:15px;line-height:1.5;color:#b8b8b8;max-width:560px">A concept prototype presented with Jendranath at the Academy exhibition; not a shipped product.</p></div>
+</div>
+</section>
+
+<!-- SNAPSHOT -->
+<section style="padding:100px 16px 0">
+<p style="margin:0 0 14px;font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:#8c8c8c">Project snapshot</p>
+<div style="border-top:1px solid #262626;padding-top:28px;display:flex;flex-wrap:wrap;gap:32px">
+<div style="flex:1 1 220px"><p style="font-size:clamp(40px,5vw,72px);line-height:1">8→1</p><p style="margin-top:10px;font-size:14px;line-height:1.4;color:#8c8c8c;max-width:220px">research areas narrowed to one everyday behavior</p></div>
+<div style="flex:1 1 220px"><p style="font-size:clamp(40px,5vw,72px);line-height:1">3</p><p style="margin-top:10px;font-size:14px;line-height:1.4;color:#8c8c8c;max-width:220px">steps from garment selection to verdict</p></div>
+<div style="flex:1 1 220px"><p style="font-size:clamp(40px,5vw,72px);line-height:1">1</p><p style="margin-top:10px;font-size:14px;line-height:1.4;color:#8c8c8c;max-width:220px">community partner</p></div>
+<div style="flex:1 1 220px"><p style="font-size:clamp(40px,5vw,72px);line-height:1">~500</p><p style="margin-top:10px;font-size:14px;line-height:1.4;color:#8c8c8c;max-width:220px">estimated exhibition visitors</p></div>
+</div>
+<p style="margin-top:28px;font-size:13px;color:#8c8c8c">Visitor count refers to event attendance, not app users or product adoption.</p>
+</section>
+
+<!-- 01 CONTEXT -->
+<section id="context" style="padding:160px 16px 0">
+<p style="margin:0 0 14px;font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:#8c8c8c">01 / Context &amp; Problem <span style="margin-left:12px;border:1px solid #444;border-radius:999px;padding:3px 10px;font-size:12px;letter-spacing:0;text-transform:none;color:#bdbdbd">Team</span></p>
+<div style="border-top:1px solid #262626;padding-top:28px;display:flex;flex-wrap:wrap;gap:32px 48px">
+<h2 style="flex:1 1 460px;font-size:clamp(32px,3.8vw,56px);font-weight:300;line-height:1.08;letter-spacing:-.01em">A familiar pile. <em style="color:#9a9a9a">An everyday decision.</em></h2>
+<p style="flex:1 1 380px;font-size:17px;line-height:1.5;color:#d6d6d6;max-width:560px">The Chair began with an open brief: create something inspired by Jendranath and its community. The opportunity emerged from a small behavior around caring for clothes already owned.</p>
+</div>
+
+<div style="margin-top:64px;display:flex;flex-wrap:wrap;gap:24px 48px">
+<p style="flex:1 1 460px;font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:#8c8c8c">The community partner</p>
+<p style="flex:1 1 380px;font-size:17px;line-height:1.5;color:#d6d6d6;max-width:560px">Jendranath connects remote Indigenous and local makers with buyers who share ethical values. It also acts as a bridge between communities. The challenge did not prescribe a product, so the team explored where a design intervention could fit.</p>
+</div>
+
+<div style="margin-top:56px;display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:16px"><img src="assets/context-community.webp" alt="People sorting through clothes at an outdoor table with a Jendranath sign" style="display:block;width:100%;aspect-ratio:3/4;object-fit:cover;border-radius:24px;background:#111"><img src="assets/context-group.webp" alt="Group photo behind the Jendranath table of woven and textile goods" style="display:block;width:100%;aspect-ratio:3/4;object-fit:cover;border-radius:24px;background:#111"><img src="assets/context-pile.webp" alt="A stool piled with clothes next to a tablet showing The Chair at the exhibition" style="display:block;width:100%;aspect-ratio:3/4;object-fit:cover;border-radius:24px;background:#111"></div><p style="margin-top:12px;font-size:13px;color:#8c8c8c">With the Jendranath community, and the chair pile on display at the Academy exhibition.</p>
+
+<div style="margin-top:64px;display:flex;flex-wrap:wrap;gap:24px 48px">
+<p style="flex:1 1 460px;font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:#8c8c8c">The everyday problem</p>
+<div style="flex:1 1 380px;max-width:560px">
+<h3 style="font-size:28px;font-weight:300;line-height:1.2">People don’t struggle with buying less. <em style="color:#9a9a9a">They struggle with caring for what they already own.</em></h3>
+<p style="margin-top:20px;font-size:17px;line-height:1.5;color:#d6d6d6">Most people know the pile: clothes too dirty for the closet, but too clean for the laundry. Items worn once or twice end up on a chair or sofa until everything gets washed at the end of the week.</p>
+</div>
+</div>
+
+<div style="margin-top:48px;display:flex;flex-wrap:wrap;gap:16px">
+<div style="flex:1 1 260px;background:#111;border:1px solid #232323;border-radius:20px;padding:24px"><h4 style="font-size:18px;font-weight:400">Too many factors</h4><p style="margin-top:10px;font-size:15px;line-height:1.5;color:#b8b8b8">Fabric, activity and environment all affect whether a garment needs washing.</p></div>
+<div style="flex:1 1 260px;background:#111;border:1px solid #232323;border-radius:20px;padding:24px"><h4 style="font-size:18px;font-weight:400">A small decision</h4><p style="margin-top:10px;font-size:15px;line-height:1.5;color:#b8b8b8">Users face too much thinking for a routine, everyday choice.</p></div>
+<div style="flex:1 1 260px;background:#111;border:1px solid #232323;border-radius:20px;padding:24px"><h4 style="font-size:18px;font-weight:400">Two bad extremes</h4><p style="margin-top:10px;font-size:15px;line-height:1.5;color:#b8b8b8">Overwashing wears clothes out sooner; underwashing raises hygiene concerns.</p></div>
+</div>
+
+<div style="margin-top:16px;border:1px solid #333;border-radius:24px;padding:28px;display:flex;flex-wrap:wrap;gap:16px 48px">
+<p style="flex:1 1 300px;font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:#8c8c8c">Design opportunity</p>
+<p style="flex:2 1 420px;font-size:20px;line-height:1.4;color:#f0f0f0">Make clothing care easier to act on. Help people decide what to do with the clothes on the chair, without turning the experience into another sustainability lesson or a complicated tracking system.</p>
+</div>
+</section>
+
+<!-- 02 RESEARCH -->
+<section id="research" style="padding:160px 16px 0">
+<p style="margin:0 0 14px;font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:#8c8c8c">02 / Research &amp; Product Direction <span style="margin-left:12px;border:1px solid #444;border-radius:999px;padding:3px 10px;font-size:12px;letter-spacing:0;text-transform:none;color:#bdbdbd">Team</span></p>
+<div style="border-top:1px solid #262626;padding-top:28px;display:flex;flex-wrap:wrap;gap:32px 48px">
+<h2 style="flex:1 1 460px;font-size:clamp(32px,3.8vw,56px);font-weight:300;line-height:1.08;letter-spacing:-.01em">Start small. <em style="color:#9a9a9a">Build on what people already do.</em></h2>
+<p style="flex:1 1 380px;font-size:17px;line-height:1.5;color:#d6d6d6;max-width:560px">The research surfaced a broad sustainability landscape. The team narrowed it to a behavior close to everyday life: deciding whether a worn garment can be worn again.</p>
+</div>
+
+<div style="margin-top:64px;display:flex;flex-wrap:wrap;gap:24px 48px">
+<p style="flex:1 1 460px;font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:#8c8c8c">Research approach</p>
+<p style="flex:1 1 380px;font-size:17px;line-height:1.5;color:#d6d6d6;max-width:560px">Interviews with Jendranath and emerging adults interested in fashion, followed by further research.&nbsp;</p>
+</div>
+
+<div style="margin-top:40px;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:28px 24px;align-items:start">
+
+<!-- 01 -->
+<div>
+<div style="border-top:1px solid #444;padding-top:12px;margin-bottom:16px;display:flex;align-items:baseline;gap:10px"><span style="font-size:13px;color:#8c8c8c">01</span><h2 style="font-size:24px;font-weight:400">Awareness</h2></div>
+<ul style="display:flex;flex-direction:column;gap:14px">
+<li style="background:#f3ead7;color:#1a1a1a;border-radius:6px;padding:16px 18px;transform:rotate(-1deg)"><p style="font-size:17px;line-height:1.35">People are not aware of their responsibility.</p></li>
+<li style="background:#f3ead7;color:#1a1a1a;border-radius:6px;padding:16px 18px;transform:rotate(.8deg)"><p style="font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:#5c5444">How might we</p><p style="margin-top:8px;font-size:17px;line-height:1.35"><em>How do we increase people’s awareness of the process?</em></p></li>
+</ul>
+</div>
+
+<!-- 02 -->
+<div>
+<div style="border-top:1px solid #444;padding-top:12px;margin-bottom:16px;display:flex;align-items:baseline;gap:10px"><span style="font-size:13px;color:#8c8c8c">02</span><h2 style="font-size:24px;font-weight:400">Readability</h2></div>
+<ul style="display:flex;flex-direction:column;gap:14px">
+<li style="background:#f3ead7;color:#1a1a1a;border-radius:6px;padding:16px 18px;transform:rotate(.9deg)"><p style="font-size:17px;line-height:1.35">Eco labels are confusing.</p></li>
+<li style="background:#f3ead7;color:#1a1a1a;border-radius:6px;padding:16px 18px;transform:rotate(-.8deg)"><p style="font-size:17px;line-height:1.35">It’s not clear what to do with their clothes.</p></li>
+<li style="background:#f3ead7;color:#1a1a1a;border-radius:6px;padding:16px 18px;transform:rotate(.5deg)"><p style="font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:#5c5444">How might we</p><p style="margin-top:8px;font-size:17px;line-height:1.35"><em>How do we make eco labels more readable?</em></p></li>
+</ul>
+</div>
+
+<!-- 03 -->
+<div>
+<div style="border-top:1px solid #444;padding-top:12px;margin-bottom:16px;display:flex;align-items:baseline;gap:10px"><span style="font-size:13px;color:#8c8c8c">03</span><h2 style="font-size:24px;font-weight:400">Trust</h2></div>
+<ul style="display:flex;flex-direction:column;gap:14px">
+<li style="background:#f3ead7;color:#1a1a1a;border-radius:6px;padding:16px 18px;transform:rotate(-.7deg)"><p style="font-size:17px;line-height:1.35">Greenwashing: people don’t trust the sustainable label.</p></li>
+</ul>
+</div>
+
+<!-- 04 -->
+<div>
+<div style="border-top:1px solid #444;padding-top:12px;margin-bottom:16px;display:flex;align-items:baseline;gap:10px"><span style="font-size:13px;color:#8c8c8c">04</span><h2 style="font-size:24px;font-weight:400">Operational cost</h2></div>
+<ul style="display:flex;flex-direction:column;gap:14px">
+<li style="background:#f3ead7;color:#1a1a1a;border-radius:6px;padding:16px 18px;transform:rotate(.8deg)"><p style="font-size:17px;line-height:1.35">People complain about not being paid.</p></li>
+<li style="background:#f3ead7;color:#1a1a1a;border-radius:6px;padding:16px 18px;transform:rotate(-.9deg)"><p style="font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:#5c5444">How might we</p><p style="margin-top:8px;font-size:17px;line-height:1.35"><em>How can we operate sustainably without sacrificing money?</em></p></li>
+</ul>
+</div>
+
+<!-- 05 -->
+<div>
+<div style="border-top:1px solid #444;padding-top:12px;margin-bottom:16px;display:flex;align-items:baseline;gap:10px"><span style="font-size:13px;color:#8c8c8c">05</span><h2 style="font-size:24px;font-weight:400">Investment</h2></div>
+<ul style="display:flex;flex-direction:column;gap:14px">
+<li style="background:#f3ead7;color:#1a1a1a;border-radius:6px;padding:16px 18px;transform:rotate(-.6deg)"><p style="font-size:17px;line-height:1.35">People aren’t aware that sustainability is an investment in a sustainable lifestyle.</p></li>
+</ul>
+</div>
+
+<!-- 06 -->
+<div>
+<div style="border-top:1px solid #444;padding-top:12px;margin-bottom:16px;display:flex;align-items:baseline;gap:10px"><span style="font-size:13px;color:#8c8c8c">06</span><h2 style="font-size:24px;font-weight:400">Privilege</h2></div>
+<ul style="display:flex;flex-direction:column;gap:14px">
+<li style="background:#f3ead7;color:#1a1a1a;border-radius:6px;padding:16px 18px;transform:rotate(.9deg)"><p style="font-size:17px;line-height:1.35">Sustainable living is a privilege because of the upfront cost.</p></li>
+<li style="background:#f3ead7;color:#1a1a1a;border-radius:6px;padding:16px 18px;transform:rotate(-.7deg)"><p style="font-size:17px;line-height:1.35">People don’t have a choice, or aren’t aware they could live sustainably.</p></li>
+</ul>
+</div>
+
+<!-- 07 -->
+<div>
+<div style="border-top:1px solid #444;padding-top:12px;margin-bottom:16px;display:flex;align-items:baseline;gap:10px"><span style="font-size:13px;color:#8c8c8c">07</span><h2 style="font-size:24px;font-weight:400">Reach &amp; attention</h2></div>
+<ul style="display:flex;flex-direction:column;gap:14px">
+<li style="background:#f3ead7;color:#1a1a1a;border-radius:6px;padding:16px 18px;transform:rotate(-.8deg)"><p style="font-size:17px;line-height:1.35">It’s in English, so it doesn’t reach enough people.</p></li>
+<li style="background:#f3ead7;color:#1a1a1a;border-radius:6px;padding:16px 18px;transform:rotate(1deg)"><p style="font-size:17px;line-height:1.35">People have little attention span.</p></li>
+</ul>
+</div>
+
+<!-- 08 -->
+<div>
+<div style="border-top:1px solid #444;padding-top:12px;margin-bottom:16px;display:flex;align-items:baseline;gap:10px"><span style="font-size:13px;color:#8c8c8c">08</span><h2 style="font-size:24px;font-weight:400">Pride &amp; self-interest</h2></div>
+<ul style="display:flex;flex-direction:column;gap:14px">
+<li style="background:#f3ead7;color:#1a1a1a;border-radius:6px;padding:16px 18px;transform:rotate(.7deg)"><p style="font-size:17px;line-height:1.35">Emphasize a system of pride: “Look, I have a little sticker.”</p></li>
+<li style="background:#f3ead7;color:#1a1a1a;border-radius:6px;padding:16px 18px;transform:rotate(-1deg)"><p style="font-size:17px;line-height:1.35">You can’t remove the selfishness of a human being.</p></li>
+<li style="background:#f3ead7;color:#1a1a1a;border-radius:6px;padding:16px 18px;transform:rotate(.6deg)"><p style="font-size:17px;line-height:1.35">Give them a second benefit, for themselves.</p></li>
+</ul>
+</div>
+
+</div>
+
+<p style="margin:72px 0 16px;font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:#8c8c8c">Eight areas explored</p>
+<ul style="display:flex;flex-wrap:wrap;gap:10px;font-size:16px">
+<li style="border:1px solid #333;border-radius:999px;padding:10px 20px">Awareness</li>
+<li style="border:1px solid #333;border-radius:999px;padding:10px 20px">Readability</li>
+<li style="border:1px solid #333;border-radius:999px;padding:10px 20px">Trust</li>
+<li style="border:1px solid #333;border-radius:999px;padding:10px 20px">Operational cost</li>
+<li style="border:1px solid #333;border-radius:999px;padding:10px 20px">Investment</li>
+<li style="border:1px solid #333;border-radius:999px;padding:10px 20px">Privilege</li>
+<li style="border:1px solid #333;border-radius:999px;padding:10px 20px">Reach &amp; attention</li>
+<li style="border:1px solid #333;border-radius:999px;padding:10px 20px">Pride &amp; self-interest</li>
+</ul>
+
+<p style="margin:72px 0 16px;font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:#8c8c8c">Three insights that shaped the direction</p>
+<div style="display:flex;flex-wrap:wrap;gap:16px">
+<div style="flex:1 1 260px;background:#111;border:1px solid #232323;border-radius:20px;padding:24px"><p style="font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:#8c8c8c">01 / Start small</p><p style="margin-top:14px;font-size:16px;line-height:1.5;color:#d6d6d6">Jendranath emphasized that behavior change is difficult. People should not need to be perfect to begin.</p></div>
+<div style="flex:1 1 260px;background:#111;border:1px solid #232323;border-radius:20px;padding:24px"><p style="font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:#8c8c8c">02 / Use the existing mental model</p><p style="margin-top:14px;font-size:16px;line-height:1.5;color:#d6d6d6">The chair or sofa already holds clothes worn once or twice. The product could build on this familiar habit.</p></div>
+<div style="flex:1 1 260px;background:#111;border:1px solid #232323;border-radius:20px;padding:24px"><p style="font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:#8c8c8c">03 / Care is sustainability</p><p style="margin-top:14px;font-size:16px;line-height:1.5;color:#d6d6d6">The way people care for what they own can help garments last longer. Getting the wash balance right became the focus.</p></div>
+</div>
+
+<div style="margin-top:16px;border:1px solid #333;border-radius:24px;padding:28px;display:flex;flex-wrap:wrap;gap:16px 48px">
+<p style="flex:1 1 300px;font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:#8c8c8c">Product direction</p>
+<p style="flex:2 1 420px;font-size:20px;line-height:1.4;color:#f0f0f0">Design a pile organizer that reduces the effort of deciding whether to wash or keep a garment, while making better clothing care feel approachable.</p>
+</div>
+</section>
+
+<!-- 03 VISUAL DIRECTION -->
+<section id="visual" style="padding:72px 16px 0">
+<p style="margin:0 0 14px;font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:#8c8c8c">03 / Visual Direction <span style="margin-left:12px;background:#f3ead7;color:#1a1a1a;border-radius:999px;padding:3px 10px;font-size:12px;letter-spacing:0;text-transform:none">My work</span></p>
+<div style="border-top:1px solid #262626;padding-top:28px;display:flex;flex-wrap:wrap;gap:32px 48px">
+<h2 style="flex:1 1 460px;font-size:clamp(32px,3.8vw,56px);font-weight:300;line-height:1.08;letter-spacing:-.01em">Cozy, fun, productive. <em style="color:#9a9a9a">Drawn by hand.</em></h2>
+<p style="flex:1 1 380px;font-size:17px;line-height:1.5;color:#d6d6d6;max-width:560px">I set the visual direction for The Chair, then made the color system, typography and visual assets that carry it.&nbsp;</p>
+</div>
+
+<div style="margin-top:56px;display:flex;flex-wrap:wrap;gap:16px">
+<div style="flex:1 1 380px;background:#111;border:1px solid #232323;border-radius:24px;padding:28px"><p style="font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:#8c8c8c">Visual keywords</p><p style="margin-top:18px;font-size:clamp(28px,3vw,44px);line-height:1.1">Cozy, Fun, Productive</p></div>
+<div style="flex:1 1 380px;background:#111;border:1px solid #232323;border-radius:24px;padding:28px"><p style="font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:#8c8c8c">Art style</p><p style="margin-top:18px;font-size:clamp(28px,3vw,44px);line-height:1.1;font-style:italic">Handdrawn doodle</p><p style="margin-top:20px;font-size:16px;line-height:1.5;color:#b8b8b8;max-width:520px">To create a sense of familiarity and closeness, the visual direction takes inspiration from the everyday chair pile, something people already recognize. A hand-drawn style gives the interface a personal, approachable feel that mirrors the familiarity of the pile itself.</p></div>
+</div>
+
+<div style="margin-top:16px;background:#111;border:1px solid #232323;border-radius:24px;padding:28px;padding:28px 28px 20px">
+<p style="font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:#8c8c8c;margin-bottom:12px">App brand / style direction</p>
+<div role="img" aria-label="Feminine to Masculine: leans feminine" style="display:flex;align-items:center;gap:20px;padding:11px 0"><span style="flex:1 1 0;text-align:right;font-size:14px;letter-spacing:.06em;text-transform:uppercase;color:#d6d6d6">Feminine</span><span aria-hidden="true" style="flex:0 0 min(46%,420px);position:relative;height:18px;display:block"><span style="position:absolute;left:0;right:0;top:8px;height:1px;background:#3a3a3a"></span><span style="position:absolute;left:50%;top:0;width:1px;height:18px;background:#777"></span><span style="position:absolute;left:29%;top:2px;width:14px;height:14px;margin-left:-7px;border-radius:50%;background:#8b7bf0"></span></span><span style="flex:1 1 0;font-size:14px;letter-spacing:.06em;text-transform:uppercase;color:#d6d6d6">Masculine</span></div>
+<div role="img" aria-label="Young to Mature: leans young" style="display:flex;align-items:center;gap:20px;padding:11px 0"><span style="flex:1 1 0;text-align:right;font-size:14px;letter-spacing:.06em;text-transform:uppercase;color:#d6d6d6">Young</span><span aria-hidden="true" style="flex:0 0 min(46%,420px);position:relative;height:18px;display:block"><span style="position:absolute;left:0;right:0;top:8px;height:1px;background:#3a3a3a"></span><span style="position:absolute;left:50%;top:0;width:1px;height:18px;background:#777"></span><span style="position:absolute;left:44%;top:2px;width:14px;height:14px;margin-left:-7px;border-radius:50%;background:#8b7bf0"></span></span><span style="flex:1 1 0;font-size:14px;letter-spacing:.06em;text-transform:uppercase;color:#d6d6d6">Mature</span></div>
+<div role="img" aria-label="Luxury to Economical: leans economical" style="display:flex;align-items:center;gap:20px;padding:11px 0"><span style="flex:1 1 0;text-align:right;font-size:14px;letter-spacing:.06em;text-transform:uppercase;color:#d6d6d6">Luxury</span><span aria-hidden="true" style="flex:0 0 min(46%,420px);position:relative;height:18px;display:block"><span style="position:absolute;left:0;right:0;top:8px;height:1px;background:#3a3a3a"></span><span style="position:absolute;left:50%;top:0;width:1px;height:18px;background:#777"></span><span style="position:absolute;left:66%;top:2px;width:14px;height:14px;margin-left:-7px;border-radius:50%;background:#8b7bf0"></span></span><span style="flex:1 1 0;font-size:14px;letter-spacing:.06em;text-transform:uppercase;color:#d6d6d6">Economical</span></div>
+<div role="img" aria-label="Modern to Classic: leans modern" style="display:flex;align-items:center;gap:20px;padding:11px 0"><span style="flex:1 1 0;text-align:right;font-size:14px;letter-spacing:.06em;text-transform:uppercase;color:#d6d6d6">Modern</span><span aria-hidden="true" style="flex:0 0 min(46%,420px);position:relative;height:18px;display:block"><span style="position:absolute;left:0;right:0;top:8px;height:1px;background:#3a3a3a"></span><span style="position:absolute;left:50%;top:0;width:1px;height:18px;background:#777"></span><span style="position:absolute;left:26%;top:2px;width:14px;height:14px;margin-left:-7px;border-radius:50%;background:#8b7bf0"></span></span><span style="flex:1 1 0;font-size:14px;letter-spacing:.06em;text-transform:uppercase;color:#d6d6d6">Classic</span></div>
+<div role="img" aria-label="Playful to Serious: leans playful" style="display:flex;align-items:center;gap:20px;padding:11px 0"><span style="flex:1 1 0;text-align:right;font-size:14px;letter-spacing:.06em;text-transform:uppercase;color:#d6d6d6">Playful</span><span aria-hidden="true" style="flex:0 0 min(46%,420px);position:relative;height:18px;display:block"><span style="position:absolute;left:0;right:0;top:8px;height:1px;background:#3a3a3a"></span><span style="position:absolute;left:50%;top:0;width:1px;height:18px;background:#777"></span><span style="position:absolute;left:24%;top:2px;width:14px;height:14px;margin-left:-7px;border-radius:50%;background:#8b7bf0"></span></span><span style="flex:1 1 0;font-size:14px;letter-spacing:.06em;text-transform:uppercase;color:#d6d6d6">Serious</span></div>
+<div role="img" aria-label="Maximalist to Minimalist: leans minimalist" style="display:flex;align-items:center;gap:20px;padding:11px 0"><span style="flex:1 1 0;text-align:right;font-size:14px;letter-spacing:.06em;text-transform:uppercase;color:#d6d6d6">Maximalist</span><span aria-hidden="true" style="flex:0 0 min(46%,420px);position:relative;height:18px;display:block"><span style="position:absolute;left:0;right:0;top:8px;height:1px;background:#3a3a3a"></span><span style="position:absolute;left:50%;top:0;width:1px;height:18px;background:#777"></span><span style="position:absolute;left:55%;top:2px;width:14px;height:14px;margin-left:-7px;border-radius:50%;background:#8b7bf0"></span></span><span style="flex:1 1 0;font-size:14px;letter-spacing:.06em;text-transform:uppercase;color:#d6d6d6">Minimalist</span></div>
+</div>
+
+<p style="margin:72px 0 16px;font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:#8c8c8c">Moodboard</p>
+<img src="assets/moodboard.webp" alt="Moodboard of reference images: colorful hand-drawn illustrations of chairs and interiors, warm color palettes, felted icons and playful app and brand designs" style="display:block;width:100%;border-radius:28px;background:#444">
+<p style="margin-top:14px;font-size:14px;color:#8c8c8c">References for the hand-drawn doodle direction: illustration, color palettes and friendly app branding.</p>
+
+<p style="margin:96px 0 16px;font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:#8c8c8c">Style guide</p>
+<div style="background:#111;border:1px solid #232323;border-radius:24px;padding:28px;padding:36px">
+<h3 style="font-size:26px;font-weight:400">Brand colors</h3>
+<div style="margin-top:28px;display:flex;flex-wrap:wrap;gap:36px 64px">
+<div><p style="margin-bottom:14px;font-size:14px;color:#8c8c8c">Base</p><div style="display:flex;gap:14px"><div><div style="height:88px;width:88px;border-radius:14px;background:#FFF9E1;"></div><span style="display:block;margin-top:8px;font-size:12px;color:#8c8c8c">#FFF9E1</span></div><div><div style="height:88px;width:88px;border-radius:14px;background:#FFDC82;"></div><span style="display:block;margin-top:8px;font-size:12px;color:#8c8c8c">#FFDC82</span></div></div></div>
+<div><p style="margin-bottom:14px;font-size:14px;color:#8c8c8c">Primary &amp; secondary</p><div style="display:grid;grid-template-columns:repeat(3,88px);gap:14px"><div><div style="height:88px;width:88px;border-radius:14px;background:#598AD9;"></div></div><div><div style="height:88px;width:88px;border-radius:14px;background:#99BEF3;"></div></div><div><div style="height:88px;width:88px;border-radius:14px;background:#BADFE8;"></div></div><div><div style="height:88px;width:88px;border-radius:14px;background:#F3684B;"></div></div><div><div style="height:88px;width:88px;border-radius:14px;background:#F0474E;"></div></div><div><div style="height:88px;width:88px;border-radius:14px;background:#F9C5C7;"></div></div></div></div>
+<div><p style="margin-bottom:14px;font-size:14px;color:#8c8c8c">Neutrals</p><div style="display:grid;grid-template-columns:repeat(2,88px);gap:14px"><div><div style="height:88px;width:88px;border-radius:14px;background:#2B2420;border:1px solid #333;"></div></div><div><div style="height:88px;width:88px;border-radius:14px;background:#FAF7F2;"></div></div><div><div style="height:88px;width:88px;border-radius:14px;background:#D39775;"></div></div><div><div style="height:88px;width:88px;border-radius:14px;background:#673C33;"></div></div></div></div>
+</div>
+</div>
+
+<div style="margin-top:16px;background:#111;border:1px solid #232323;border-radius:24px;padding:28px;padding:36px">
+<h3 style="font-size:26px;font-weight:400">Color picker</h3>
+<p style="margin-top:8px;font-size:15px;color:#b8b8b8">16-color warm palette for the “Add Clothes” screen to match the core brand UI.</p>
+<div class="picker" style="margin-top:28px"><div><div style="height:72px;border-radius:14px;background:#D23E36;"></div><p style="margin-top:8px;font-size:13px;color:#d6d6d6">Dark red</p><p style="font-size:12px;color:#8c8c8c">D23E36</p></div><div><div style="height:72px;border-radius:14px;background:#F3684B;"></div><p style="margin-top:8px;font-size:13px;color:#d6d6d6">Orange</p><p style="font-size:12px;color:#8c8c8c">F3684B</p></div><div><div style="height:72px;border-radius:14px;background:#F8BE58;"></div><p style="margin-top:8px;font-size:13px;color:#d6d6d6">Yellow</p><p style="font-size:12px;color:#8c8c8c">F8BE58</p></div><div><div style="height:72px;border-radius:14px;background:#D8C4A0;"></div><p style="margin-top:8px;font-size:13px;color:#d6d6d6">Beige</p><p style="font-size:12px;color:#8c8c8c">D8C4A0</p></div><div><div style="height:72px;border-radius:14px;background:#A8C39A;"></div><p style="margin-top:8px;font-size:13px;color:#d6d6d6">Light green</p><p style="font-size:12px;color:#8c8c8c">A8C39A</p></div><div><div style="height:72px;border-radius:14px;background:#4F7856;"></div><p style="margin-top:8px;font-size:13px;color:#d6d6d6">Dark green</p><p style="font-size:12px;color:#8c8c8c">4F7856</p></div><div><div style="height:72px;border-radius:14px;background:#066D69;"></div><p style="margin-top:8px;font-size:13px;color:#d6d6d6">Dark teal</p><p style="font-size:12px;color:#8c8c8c">066D69</p></div><div><div style="height:72px;border-radius:14px;background:#9FCFC9;"></div><p style="margin-top:8px;font-size:13px;color:#d6d6d6">Light teal</p><p style="font-size:12px;color:#8c8c8c">9FCFC9</p></div><div><div style="height:72px;border-radius:14px;background:#A9C2F0;"></div><p style="margin-top:8px;font-size:13px;color:#d6d6d6">Light blue</p><p style="font-size:12px;color:#8c8c8c">A9C2F0</p></div><div><div style="height:72px;border-radius:14px;background:#5280CA;"></div><p style="margin-top:8px;font-size:13px;color:#d6d6d6">Dark blue</p><p style="font-size:12px;color:#8c8c8c">5280CA</p></div><div><div style="height:72px;border-radius:14px;background:#936EAC;"></div><p style="margin-top:8px;font-size:13px;color:#d6d6d6">Purple</p><p style="font-size:12px;color:#8c8c8c">936EAC</p></div><div><div style="height:72px;border-radius:14px;background:#EB4C8C;"></div><p style="margin-top:8px;font-size:13px;color:#d6d6d6">Pink</p><p style="font-size:12px;color:#8c8c8c">EB4C8C</p></div><div><div style="height:72px;border-radius:14px;background:#A9A29A;"></div><p style="margin-top:8px;font-size:13px;color:#d6d6d6">Gray</p><p style="font-size:12px;color:#8c8c8c">A9A29A</p></div><div><div style="height:72px;border-radius:14px;background:#673C33;"></div><p style="margin-top:8px;font-size:13px;color:#d6d6d6">Brown</p><p style="font-size:12px;color:#8c8c8c">673C33</p></div><div><div style="height:72px;border-radius:14px;background:#2B2420;border:1px solid #333;"></div><p style="margin-top:8px;font-size:13px;color:#d6d6d6">Black</p><p style="font-size:12px;color:#8c8c8c">2B2420</p></div><div><div style="height:72px;border-radius:14px;background:#FAF7F2;"></div><p style="margin-top:8px;font-size:13px;color:#d6d6d6">White</p><p style="font-size:12px;color:#8c8c8c">FAF7F2</p></div></div>
+</div>
+
+<div style="margin-top:16px;display:flex;flex-wrap:wrap;gap:16px">
+<div style="flex:1 1 460px;background:#111;border:1px solid #232323;border-radius:24px;padding:28px;padding:36px">
+<h3 style="font-size:26px;font-weight:400">Typography</h3>
+<div style="margin-top:28px;display:flex;align-items:center;gap:24px"><span aria-hidden="true" style="font-family:'Sue Ellen Francisco',cursive;font-size:96px;line-height:1">Aa</span><div><p style="font-family:'Sue Ellen Francisco',cursive;font-size:32px;line-height:1.1">Sue Ellen Francisco</p><p style="margin-top:6px;font-family:'Sue Ellen Francisco',cursive;font-size:18px;letter-spacing:.04em;color:#b8b8b8">ABCDEFGHIJKLMNOPQRSTUVWXYZ</p></div></div>
+<div style="margin-top:36px"><p style="font-family:'Sue Ellen Francisco',cursive;font-size:40px;line-height:1.1;text-transform:uppercase">Title</p><p style="margin-top:8px;font-size:13px;color:#b8b8b8">Capslock · Regular · 36px · Line height 47px · Letter spacing 0px</p><p style="margin-top:4px;font-size:13px;font-style:italic;color:#8c8c8c">For main screen headers</p></div>
+<div style="margin-top:28px"><p style="font-family:'Sue Ellen Francisco',cursive;font-size:28px;line-height:1.1;text-transform:uppercase">Body</p><p style="margin-top:8px;font-size:13px;color:#b8b8b8">Regular · 25px · Line height 34px · Letter spacing 0px</p><p style="margin-top:4px;font-size:13px;font-style:italic;color:#8c8c8c">Accent button labels</p></div>
+</div>
+<div style="flex:1 1 460px;background:#111;border:1px solid #232323;border-radius:24px;padding:28px;padding:36px">
+<h3 style="font-size:26px;font-weight:400;visibility:hidden" aria-hidden="true">.</h3>
+<div style="margin-top:28px;display:flex;align-items:center;gap:24px"><span aria-hidden="true" style="font-family:ui-rounded,'SF Pro Rounded',system-ui,sans-serif;font-size:96px;line-height:1;font-weight:500">Aa</span><div><p style="font-family:ui-rounded,'SF Pro Rounded',system-ui,sans-serif;font-size:32px;line-height:1.1;font-weight:500">SF Pro Rounded</p><p style="margin-top:6px;font-size:16px;color:#b8b8b8">ABCDEFGHIJKLMNOPQRSTUVWXYZ</p></div></div>
+<div style="margin-top:36px"><p style="font-size:28px;font-weight:500;line-height:1.1">Headline</p><p style="margin-top:8px;font-size:13px;color:#b8b8b8">Medium · 36px · Line height 28px · Letter spacing 0px</p><p style="margin-top:4px;font-size:13px;font-style:italic;color:#8c8c8c">For section titles &amp; primary module</p></div>
+<div style="margin-top:28px"><p style="font-size:20px;line-height:1.2">Body</p><p style="margin-top:8px;font-size:13px;color:#b8b8b8">Regular · 15px · Line height 20px · Letter spacing 0px</p><p style="margin-top:4px;font-size:13px;font-style:italic;color:#8c8c8c">For general UI text, standard instructions &amp; button labels</p></div>
+<div style="margin-top:28px"><p style="font-size:15px;line-height:1.2">Small</p><p style="margin-top:8px;font-size:13px;color:#b8b8b8">Regular · 13px · Line height 18px · Letter spacing 0px</p><p style="margin-top:4px;font-size:13px;font-style:italic;color:#8c8c8c">For secondary notes</p></div>
+</div>
+</div>
+
+<p style="margin:72px 0 16px;font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:#8c8c8c">Design decisions</p>
+<div style="display:flex;flex-wrap:wrap;gap:16px">
+<div style="flex:1 1 300px;background:#111;border:1px solid #232323;border-radius:20px;padding:24px"><h4 style="font-size:18px;font-weight:400">Restrained UI, colorful assets</h4><p style="margin-top:10px;font-size:15px;line-height:1.5;color:#b8b8b8">Buttons and UI elements use a cream-and-brown palette to balance the colorful clothing illustrations and keep the overall interface from feeling visually overwhelming.</p></div>
+<div style="flex:1 1 300px;background:#111;border:1px solid #232323;border-radius:20px;padding:24px"><h4 style="font-size:18px;font-weight:400">A warm 16-color picker</h4><p style="margin-top:10px;font-size:15px;line-height:1.5;color:#b8b8b8">The “Add Clothes” screen gets its own warm palette so the colors people pick match the core brand UI.</p></div>
+<div style="flex:1 1 300px;background:#111;border:1px solid #232323;border-radius:20px;padding:24px"><h4 style="font-size:18px;font-weight:400">Two typefaces, two jobs</h4><p style="margin-top:10px;font-size:15px;line-height:1.5;color:#b8b8b8">Sue Ellen Francisco, hand-lettered, for main headers and accent button labels. SF Pro Rounded for headlines, body text and notes.</p></div>
+</div>
+</section>
+
+<!-- 04 SOLUTION -->
+<section id="solution" style="padding:160px 16px 0">
+<p style="margin:0 0 14px;font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:#8c8c8c">04 / The Solution <span style="margin-left:12px;border:1px solid #444;border-radius:999px;padding:3px 10px;font-size:12px;letter-spacing:0;text-transform:none;color:#bdbdbd">Flow: team · UI: me</span></p>
+<div style="border-top:1px solid #262626;padding-top:28px;display:flex;flex-wrap:wrap;gap:32px 48px">
+<h2 style="flex:1 1 460px;font-size:clamp(32px,3.8vw,56px);font-weight:300;line-height:1.08;letter-spacing:-.01em">Turn the in-between pile <em style="color:#9a9a9a">into a clear next step.</em></h2>
+<p style="flex:1 1 380px;font-size:17px;line-height:1.5;color:#d6d6d6;max-width:560px">The Chair translates the “clean-but-dirty” pile into a short evaluation flow. Users enter garment details and how they wore it, then receive a wash-or-keep verdict.</p>
+</div>
+
+<p style="margin:72px 0 16px;font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:#8c8c8c">The three-step experience</p>
+<div style="display:flex;flex-wrap:wrap;gap:16px">
+<div style="flex:1 1 260px;background:#111;border:1px solid #232323;border-radius:20px;padding:24px"><p style="font-size:44px;line-height:1;color:#8c8c8c">01</p><h4 style="margin-top:28px;font-size:18px;font-weight:400;text-transform:uppercase;letter-spacing:.04em">Select a garment</h4><p style="margin-top:10px;font-size:15px;line-height:1.5;color:#b8b8b8">Choose category, color and fabric.</p></div>
+<div style="flex:1 1 260px;background:#111;border:1px solid #232323;border-radius:20px;padding:24px"><p style="font-size:44px;line-height:1;color:#8c8c8c">02</p><h4 style="margin-top:28px;font-size:18px;font-weight:400;text-transform:uppercase;letter-spacing:.04em">Evaluate the wear</h4><p style="margin-top:10px;font-size:15px;line-height:1.5;color:#b8b8b8">Enter hours worn, activity and environment.</p></div>
+<div style="flex:1 1 260px;background:#111;border:1px solid #232323;border-radius:20px;padding:24px"><p style="font-size:44px;line-height:1;color:#8c8c8c">03</p><h4 style="margin-top:28px;font-size:18px;font-weight:400;text-transform:uppercase;letter-spacing:.04em">Get a verdict</h4><p style="margin-top:10px;font-size:15px;line-height:1.5;color:#b8b8b8">See whether to keep the garment or wash it.</p></div>
+</div>
+
+<p style="margin:72px 0 16px;font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:#8c8c8c">Three design decisions</p>
+
+<div class="vd" style="display:flex;flex-wrap:wrap;gap:32px 64px;align-items:center">
+<div style="flex:1 1 440px;max-width:560px;margin:0 auto;background:#111;border:1px solid #232323;border-radius:24px;padding:40px;display:flex;flex-direction:column;align-items:center;justify-content:center">
+<video src="assets/thechair-flow.mp4" poster="assets/thechair-flow-poster.webp" autoplay muted loop playsinline preload="metadata" onclick="this.paused?this.play():this.pause()" ontimeupdate="var t=this.currentTime,i=t>=16?2:t>=4.5?1:0;this.closest('.vd').querySelectorAll('.vd-row').forEach((e,k)=>e.classList.toggle('on',k===i))" style="display:block;width:300px;max-width:100%;aspect-ratio:640/1392;object-fit:cover;background:#f9f1de;border-radius:38px;border:2px solid #2a2a2a;cursor:pointer"></video>
+<p style="margin-top:16px;font-size:13px;color:#8c8c8c;text-align:center"><span style="color:#d6d6d6">Screen recording · The Chair prototype</span> · tap a decision to jump to it</p>
+</div>
+<div style="flex:1 1 440px;display:flex;flex-direction:column;gap:16px">
+<div class="vd-row on" data-t="0" role="button" tabindex="0" onclick="var v=this.closest('.vd').querySelector('video');v.currentTime=parseFloat(this.dataset.t);v.play()" onkeydown="event.key==='Enter'||event.key===' '?(event.preventDefault(),this.click()):0">
+<p style="font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:#8c8c8c">Design 1/3</p>
+<h3 style="margin-top:14px;font-size:32px;font-weight:300;line-height:1.15">Make the familiar feel digital</h3>
+<p style="margin-top:18px;font-size:17px;line-height:1.5;color:#d6d6d6">The home screen centers the illustrated chair, a familiar place where worn clothes already gather. A “clothes saved from over-washing” counter adds a small personal reward.</p>
+</div>
+<div class="vd-row" data-t="4.5" role="button" tabindex="0" onclick="var v=this.closest('.vd').querySelector('video');v.currentTime=parseFloat(this.dataset.t);v.play()" onkeydown="event.key==='Enter'||event.key===' '?(event.preventDefault(),this.click()):0">
+<p style="font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:#8c8c8c">Design 2/3</p>
+<h3 style="margin-top:14px;font-size:32px;font-weight:300;line-height:1.15">Select, don’t re-enter</h3>
+<p style="margin-top:18px;font-size:17px;line-height:1.5;color:#d6d6d6">Users choose a garment from a wardrobe rack. Category, color and fabric are captured once, reducing repeated input when evaluating an item.</p>
+</div>
+<div class="vd-row" data-t="16" role="button" tabindex="0" onclick="var v=this.closest('.vd').querySelector('video');v.currentTime=parseFloat(this.dataset.t);v.play()" onkeydown="event.key==='Enter'||event.key===' '?(event.preventDefault(),this.click()):0">
+<p style="font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:#8c8c8c">Design 3/3</p>
+<h3 style="margin-top:14px;font-size:32px;font-weight:300;line-height:1.15">Replace guesswork with a clear verdict</h3>
+<p style="margin-top:18px;font-size:17px;line-height:1.5;color:#d6d6d6">Steppers and sliders collect hours worn, environment and activity. The flow ends with two understandable choices: keep or wash.</p>
+</div>
+</div>
+</div>
+
+</section>
+
+<!-- 05 OUTCOME -->
+<section id="outcome" style="padding:72px 16px 0">
+<p style="margin:0 0 14px;font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:#8c8c8c">05 / Outcome &amp; Reflection</p>
+<div style="border-top:1px solid #262626;padding-top:28px;display:flex;flex-wrap:wrap;gap:32px 48px">
+<h2 style="flex:1 1 460px;font-size:clamp(32px,3.8vw,56px);font-weight:300;line-height:1.08;letter-spacing:-.01em">A focused concept, <em style="color:#9a9a9a">ready for real-world validation.</em></h2>
+<p style="flex:1 1 380px;font-size:17px;line-height:1.5;color:#d6d6d6;max-width:560px">The prototype was presented at the Apple Developer Academy end-of-challenge exhibition. The project explored a design direction; it was not a shipped product, and no product usage data was collected.</p>
+</div>
+
+
+<div style="margin-top:56px;display:flex;flex-wrap:wrap;gap:16px">
+<div style="flex:1 1 420px;background:#111;border:1px solid #232323;border-radius:24px;padding:28px"><p style="font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:#8c8c8c">Project outcome</p><p style="margin-top:16px;font-size:17px;line-height:1.5;color:#d6d6d6">A mobile-app concept developed with Jendranath and exhibited at the Academy showcase. Jendranath’s feedback encouraged the team to start with a small, achievable behavior.</p></div>
+<div style="flex:1 1 420px;background:#111;border:1px solid #232323;border-radius:24px;padding:28px"><p style="font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:#8c8c8c">Reach, not adoption</p><p style="margin-top:16px;font-size:17px;line-height:1.5;color:#d6d6d6">The exhibition welcomed an estimated 500 visitors. This is event attendance, not a count of people who used or adopted the app.</p></div>
+</div>
+
+<p style="margin:72px 0 16px;font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:#8c8c8c">What I’d improve</p>
+<div style="display:flex;flex-wrap:wrap;gap:16px">
+<div style="flex:1 1 280px;background:#111;border:1px solid #232323;border-radius:20px;padding:24px"><h4 style="font-size:18px;font-weight:400">Test it with real use</h4><p style="margin-top:10px;font-size:15px;line-height:1.5;color:#b8b8b8">Try the wash-interval logic on real wardrobes over several weeks, so the keep-or-wash verdict rests on behavior, not assumptions.</p></div>
+<div style="flex:1 1 280px;background:#111;border:1px solid #232323;border-radius:20px;padding:24px"><h4 style="font-size:18px;font-weight:400">Refine by fabric and occasion</h4><p style="margin-top:10px;font-size:15px;line-height:1.5;color:#b8b8b8">Adjust the verdict for different fabrics and for how and where a garment was worn.</p></div>
+<div style="flex:1 1 280px;background:#111;border:1px solid #232323;border-radius:20px;padding:24px"><h4 style="font-size:18px;font-weight:400">Reach more people</h4><p style="margin-top:10px;font-size:15px;line-height:1.5;color:#b8b8b8">Explore additional language support so the app fits more communities.</p></div>
+
+</div>
+
+<p style="margin:72px 0 16px;font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:#8c8c8c">What the project demonstrated</p>
+<div style="display:flex;flex-wrap:wrap;gap:16px">
+<div style="flex:1 1 220px;background:#111;border:1px solid #232323;border-radius:20px;padding:24px"><h4 style="font-size:18px;font-weight:400">Research</h4><p style="margin-top:10px;font-size:15px;line-height:1.5;color:#b8b8b8">Explore a broad problem space and synthesize themes.</p></div>
+<div style="flex:1 1 220px;background:#111;border:1px solid #232323;border-radius:20px;padding:24px"><h4 style="font-size:18px;font-weight:400">Scoping</h4><p style="margin-top:10px;font-size:15px;line-height:1.5;color:#b8b8b8">Narrow the opportunity to one everyday behavior.</p></div>
+<div style="flex:1 1 220px;background:#111;border:1px solid #232323;border-radius:20px;padding:24px"><h4 style="font-size:18px;font-weight:400">UX design</h4><p style="margin-top:10px;font-size:15px;line-height:1.5;color:#b8b8b8">Translate the behavior into a three-step flow.</p></div>
+<div style="flex:1 1 220px;background:#111;border:1px solid #232323;border-radius:20px;padding:24px"><h4 style="font-size:18px;font-weight:400">Visual design</h4><p style="margin-top:10px;font-size:15px;line-height:1.5;color:#b8b8b8">Use illustration and tone to make care feel approachable.</p></div>
+</div>
+
+</section>
+
+<!-- NEXT -->
+<a href="index.html" style="margin-top:160px;border-top:1px solid #262626;padding:48px 16px;display:flex;flex-wrap:wrap;justify-content:space-between;align-items:baseline;gap:12px">
+<span style="font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:#8c8c8c">Next project</span>
+<span style="font-size:clamp(28px,3.6vw,52px);font-weight:300">Back to all work →</span>
+</a>
+
+<!-- FOOTER -->
+<footer id="contact" style="background:#fafafa;color:#000;padding:16px 16px 0">
+<div style="display:flex;flex-wrap:wrap;gap:32px 48px;justify-content:space-between">
+<svg width="92" height="42" viewBox="0 0 92 42" aria-hidden="true"><circle cx="21" cy="21" r="20" fill="#000"></circle></svg>
+<div style="flex:0 1 360px;font-size:15px;line-height:1.5">
+<p style="font-size:13px;letter-spacing:.04em">OFFICE</p>
+<p style="margin-top:14px">Based in Jakarta / Bali<br>&nbsp;Indonesia</p>
+<p style="margin-top:36px;font-size:13px;letter-spacing:.04em">CONTACT</p>
+<p style="margin-top:14px"><a href="mailto:charissamyandra@gmail.com" style="text-decoration:underline;text-underline-offset:3px">charissamyandra@gmail.com</a></p>
+</div>
+<div style="font-size:15px;line-height:1.7;display:flex;flex-direction:column">
+<p style="font-size:13px;letter-spacing:.04em;margin-bottom:14px">SOCIAL</p>
+<a href="https://www.linkedin.com/in/charissamyandra" target="_blank" rel="noopener">LinkedIn</a>
+</div>
+</div>
+<p aria-hidden="true" style="margin-top:80px;font-size:23vw;font-weight:500;line-height:.8;letter-spacing:-.04em;white-space:nowrap;overflow:hidden;padding-bottom:2vw">Charissa</p>
+</footer>
+</div>
+</body>
+</html>

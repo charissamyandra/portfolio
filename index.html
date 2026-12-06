@@ -1,87 +1,130 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Charissa — UI/UX Designer</title>
-  <meta name="description" content="Portfolio of Charissa, UI/UX designer. Work in progress.">
-  <link rel="stylesheet" href="style.css">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Charissa Myandra — UI/UX Designer</title>
+<meta name="description" content="A designer driven by curiosity and thoughtful problem-solving. I enjoy understanding people and turning their needs into digital experiences that feel intuitive and delightful.">
+<meta property="og:title" content="Charissa Myandra — UI/UX Designer">
+<meta property="og:description" content="A designer driven by curiosity and thoughtful problem-solving. I enjoy understanding people and turning their needs into digital experiences that feel intuitive and delightful.">
+<meta property="og:image" content="assets/home-photo-right.webp">
+<meta name="theme-color" content="#000000">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:ital,wght@0,400;0,500;1,400&amp;display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#000}
+h1,h2,h3,p,ul,li{margin:0;padding:0}
+a{color:inherit;text-decoration:none}
+a:hover{opacity:.6}
+.tile{display:block;flex:0 0 37.8%;aspect-ratio:461/446;border-radius:28px;overflow:hidden;background:#111;scroll-snap-align:start}
+.tile:hover{opacity:1}
+.tile img{display:block;width:100%;height:100%;object-fit:cover;transition:transform .6s cubic-bezier(.2,.7,.2,1)}
+.tile:hover img{transform:scale(1.04)}
+.strip{scrollbar-width:none;scroll-snap-type:x proximity}
+.strip::-webkit-scrollbar{display:none}
+@media(max-width:1000px){.ph{position:static!important;display:inline-block!important;margin:0 6px 24px!important}.hero{padding-top:72px!important}.tile{flex-basis:70%!important}}
+
+html{scroll-behavior:smooth}
+body{background:#000;color:#fff;font-family:'Instrument Sans',system-ui,sans-serif;font-weight:300;overflow-x:hidden}
+.page{width:100%;max-width:1280px;margin:0 auto;overflow:hidden}
+img,video{max-width:100%}
+.page footer p[aria-hidden]{font-size:min(23vw,294px)!important}
+@media(max-width:900px){.page [style*="grid-template-columns:repeat(4"]{grid-template-columns:repeat(2,minmax(0,1fr))!important}}
+@media(max-width:760px){
+  .page section{padding-top:96px!important}
+  .page [style*="flex:1 1 3"],.page [style*="flex:1 1 4"],.page [style*="flex:2 1 4"]{flex-basis:100%!important}
+  .page div,.page section,.page article{min-width:0}
+  .page h1,.page h2,.page h3,.page h4,.page p{overflow-wrap:break-word}
+}
+@media(max-width:560px){.page [style*="grid-template-columns:repeat(4"]{grid-template-columns:minmax(0,1fr)!important}}
+</style>
 </head>
 <body>
+<div class="page">
+<!-- NAV -->
+<header style="display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:12px;padding:16px">
+<a href="#top" style="font-size:15px;font-weight:400;letter-spacing:.02em">CHARISSA MYANDRA</a>
+<nav aria-label="Main" style="display:flex;gap:28px;font-size:15px"><a href="#work">Work</a><a href="#about">About</a><a href="#contact">Contact</a></nav>
+</header>
 
-  <!-- ===== HEADER ===== -->
-  <header class="top">
-    <a href="#" class="logo">Charissa</a>
-    <nav>
-      <a href="#work">Work</a>
-      <a href="#about">About</a>
-      <a href="#contact">Contact</a>
-    </nav>
-  </header>
+<!-- HERO -->
+<section id="top" class="hero" style="padding:230px 16px 0;text-align:center">
+<div style="position:relative;max-width:1248px;margin:0 auto">
+<img class="ph" src="assets/home-photo-left.webp" alt="Charissa standing in front of the Apple Developer Academy sign" draggable="false" style="position:absolute;left:calc(50% - 422px);top:68px;width:104px;height:auto">
+<img class="ph" src="assets/home-photo-right.webp" alt="Portrait of Charissa smiling" draggable="false" style="position:absolute;left:calc(50% + 324px);top:57px;width:105px;height:auto">
+<p style="font-size:22px;line-height:1.15;letter-spacing:-.03em">Hi, I’m Charissa</p>
+<h1 style="margin-top:6px;font-size:clamp(34px,4.85vw,62px);font-weight:400;line-height:1.1;letter-spacing:-.05em">I make designs go from<br>“owh?” to “owh!”</h1>
+<p style="margin:20px auto 0;max-width:640px;font-size:clamp(17px,1.875vw,24px);line-height:1.1;letter-spacing:-.04em;color:#8c8c8c">A designer driven by curiosity and thoughtful problem-solving. I enjoy understanding people and turning their needs into digital experiences that feel intuitive and delightful.</p>
+</div>
+</section>
 
-  <!-- ===== HERO ===== -->
-  <section class="hero">
-    <p class="tag">UI/UX Designer · Portfolio in progress</p>
-    <h1>Hi, I'm Charissa.<br>I design interfaces that feel <em>easy</em>.</h1>
-    <p class="lead">This site is being built right now. Three case studies are on the way — the previews below show what's coming.</p>
-    <a class="btn" href="#work">See the projects</a>
-  </section>
+<!-- WORK -->
+<section id="work" style="padding:170px 0 0">
+<h2 style="padding:0 16px;font-size:24px;font-weight:400;line-height:1.2;letter-spacing:-.04em">My projects</h2>
+<article style="margin-top:108px">
+<div style="display:flex;flex-wrap:wrap;justify-content:space-between;gap:24px 48px;padding:0 30px">
+<div style="flex:1 1 360px;max-width:520px;display:flex;gap:17px">
+<span style="flex:none;min-width:27px;font-size:17px;line-height:1.2;letter-spacing:-.03em;color:#8c8c8c">001</span>
+<div>
+<h3 style="font-size:17px;font-weight:500;line-height:1.2;letter-spacing:-.03em">Not clean. Not dirty. Just The Chair.</h3>
+<p style="margin-top:2px;max-width:300px;font-size:17px;font-weight:500;line-height:1.2;letter-spacing:-.03em;color:#8c8c8c">Helping young adults make their clothes last longer, one pile at a time.</p>
+</div>
+</div>
+<div style="flex:0 1 316px">
+<p style="font-size:16px;line-height:1.14;letter-spacing:-.035em">The Chair is a mobile app that helps young adults decide whether their worn clothes need washing or can be worn again. By turning the familiar pile of clothes on a chair into a simple wash-or-keep decision, it makes caring for your clothes easier and helps them last longer.</p>
+<a href="the-chair.html" style="display:inline-flex;align-items:center;gap:6px;margin-top:40px;font-size:16px;letter-spacing:-.03em;color:#8c8c8c">See Case Study <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"></path></svg></a>
+</div>
+</div>
+<div class="strip" tabindex="0" role="region" aria-label="The Chair project images" style="margin:34px 30px 0;display:flex;gap:20px;overflow-x:auto"><a class="tile" href="the-chair.html" tabindex="-1" aria-hidden="true"><img src="assets/home-chair-1.webp" alt="The Chair app on a cream background: the home screen in the middle, with the select-clothes and evaluate screens beside it" draggable="false"></a><a class="tile" href="the-chair.html" tabindex="-1" aria-hidden="true"><img src="assets/home-chair-2.webp" alt="A stool piled with clothes and a tablet running the app at the exhibition" draggable="false"></a><a class="tile" href="the-chair.html" tabindex="-1" aria-hidden="true"><img src="assets/home-chair-3.webp" alt="The Chair select-clothes and evaluate screens, tilted side by side on a cream background" draggable="false"></a><a class="tile" href="the-chair.html" tabindex="-1" aria-hidden="true"><img src="assets/home-chair-4.webp" alt="Visitors sorting through clothes at The Chair community session outdoors" draggable="false"></a></div>
+</article>
+<article style="margin-top:108px">
+<div style="display:flex;flex-wrap:wrap;justify-content:space-between;gap:24px 48px;padding:0 30px">
+<div style="flex:1 1 360px;max-width:520px;display:flex;gap:17px">
+<span style="flex:none;min-width:27px;font-size:17px;line-height:1.2;letter-spacing:-.03em;color:#8c8c8c">002</span>
+<div>
+<h3 style="font-size:17px;font-weight:500;line-height:1.2;letter-spacing:-.03em">Helping you collect research as you go.</h3>
+<p style="margin-top:2px;max-width:300px;font-size:17px;font-weight:500;line-height:1.2;letter-spacing:-.03em;color:#8c8c8c">Bringing scattered research together, without breaking your flow.</p>
+</div>
+</div>
+<div style="flex:0 1 316px">
+<p style="font-size:16px;line-height:1.14;letter-spacing:-.035em">Buckety is a Mac research companion that lets you quickly collect text, links, and images as you browse, keeping your sources together without constantly switching apps.</p>
+<a href="buckety.html" style="display:inline-flex;align-items:center;gap:6px;margin-top:40px;font-size:16px;letter-spacing:-.03em;color:#8c8c8c">See Case Study <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"></path></svg></a>
+</div>
+</div>
+<div class="strip" tabindex="0" role="region" aria-label="Buckety project images" style="margin:34px 30px 0;display:flex;gap:20px;overflow-x:auto"><a class="tile" href="buckety.html" tabindex="-1" aria-hidden="true"><img src="assets/home-buckety-1.webp" alt="Instagram post: Discover, Bucket, Dig Deeper, with the Buckety mascot" draggable="false"></a><a class="tile" href="buckety.html" tabindex="-1" aria-hidden="true"><img src="assets/home-buckety-3.webp" alt="Instagram post: Buckety, isn’t your next notes app" draggable="false"></a><a class="tile" href="buckety.html" tabindex="-1" aria-hidden="true"><img src="assets/home-buckety-2.webp" alt="Buckety app: dragging content into a bucket" draggable="false"></a><a class="tile" href="buckety.html" tabindex="-1" aria-hidden="true"><img src="assets/home-buckety-4.webp" alt="Instagram post: What’s your Mac’s accent color?" draggable="false"></a></div>
+</article>
+</section>
 
-  <!-- ===== WORK ===== -->
-  <section id="work" class="work">
-    <h2>Selected work</h2>
+<!-- ABOUT -->
+<section id="about" style="padding:87px 16px 140px">
+<div style="display:flex;flex-wrap:wrap;gap:24px 16px">
+<h2 style="flex:1 1 440px;font-size:30px;font-weight:400;line-height:1.2;letter-spacing:-.04em">A little about me</h2>
+<div style="flex:1 1 440px;font-size:clamp(20px,2.03vw,26px);line-height:1.08;letter-spacing:-.045em">
+<p>I'm a designer from Indonesia with a background in Visual Communication Design. My educational journey has taken me from the University of the Arts London to Universitas Pelita Harapan, with an exchange experience at Hanyang University in South Korea through the IISMA scholarship. Experiencing different cultures and learning environments has broadened my perspective and shaped how I approach ideas and collaborate with others.</p>
+<p style="margin-top:26px">Currently, I'm expanding my practice into digital product design at Apple Developer Academy Bali, Indonesia. Beyond the screen, I'm drawn to visual storytelling, film, art direction, motion, 3D, and spatial experiences, always curious about exploring new ways to create.</p>
+</div>
+</div>
+</section>
 
-    <!-- PROJECT 1 — duplicate this block to add more -->
-    <article class="project">
-      <div class="thumb" style="--c:#f6e7a1">The Chair</div>
-      <div class="info">
-        <span class="status">Case study coming soon</span>
-        <h3>The Chair</h3>
-        <p>A cozy, hand-drawn laundry-chair app concept, designed with the Jendranath community and shown at the Apple Developer Academy exhibition.</p>
-        <p class="meta">UI · Brand · Illustration</p>
-        <!-- When ready, change href="#" to the case-study page, e.g. href="the-chair.html" -->
-        <a href="#" class="link">Read case study →</a>
-      </div>
-    </article>
-
-    <!-- PROJECT 2 -->
-    <article class="project">
-      <div class="thumb" style="--c:#cfe0f5">Buckety</div>
-      <div class="info">
-        <span class="status">Case study coming soon</span>
-        <h3>Buckety</h3>
-        <p>A Mac research-companion app for social media moodboarding, strategy and brand perception.</p>
-        <p class="meta">Product design · Mac app</p>
-        <a href="#" class="link">Read case study →</a>
-      </div>
-    </article>
-
-    <!-- PROJECT 3 -->
-    <article class="project">
-      <div class="thumb" style="--c:#f7d3c4">Edtech App</div>
-      <div class="info">
-        <span class="status">Case study coming soon</span>
-        <h3>Edtech App</h3>
-        <p>A learning app that aims to actually teach, rather than gamify for its own sake.</p>
-        <p class="meta">UX research · UI</p>
-        <a href="#" class="link">Read case study →</a>
-      </div>
-    </article>
-  </section>
-
-  <!-- ===== ABOUT ===== -->
-  <section id="about" class="about">
-    <h2>About</h2>
-    <p>I'm a UI/UX designer graduating in 2026. Write 2–3 sentences here about how you work and what you care about.</p>
-  </section>
-
-  <!-- ===== CONTACT ===== -->
-  <section id="contact" class="contact">
-    <h2>Let's talk</h2>
-    <p><a href="mailto:your@email.com">your@email.com</a></p>
-    <p><a href="#">LinkedIn</a> · <a href="#">Instagram</a></p>
-  </section>
-
-  <footer>© 2026 Charissa · Last updated Dec 2026</footer>
+<!-- CONTACT -->
+<footer id="contact" style="background:#fafafa;color:#000;padding:16px 16px 0">
+<div style="display:flex;flex-wrap:wrap;gap:32px 48px;justify-content:space-between">
+<svg width="92" height="42" viewBox="0 0 92 42" aria-hidden="true"><circle cx="21" cy="21" r="20" fill="#000"></circle></svg>
+<div style="flex:0 1 360px;font-size:15px;line-height:1.5">
+<p style="font-size:13px;letter-spacing:.04em">OFFICE</p>
+<p style="margin-top:14px">Based in Jakarta / Bali<br>Indonesia</p>
+<p style="margin-top:36px;font-size:13px;letter-spacing:.04em">CONTACT</p>
+<p style="margin-top:14px"><a href="mailto:charissamyandra@gmail.com" style="text-decoration:underline;text-underline-offset:3px">charissamyandra@gmail.com</a></p>
+</div>
+<div style="font-size:15px;line-height:1.7;display:flex;flex-direction:column">
+<p style="font-size:13px;letter-spacing:.04em;margin-bottom:14px">SOCIAL</p>
+<a href="https://www.linkedin.com/in/charissamyandra" target="_blank" rel="noopener">LinkedIn</a>
+</div>
+</div>
+<p aria-hidden="true" style="margin-top:80px;font-size:23vw;font-weight:500;line-height:.8;letter-spacing:-.04em;white-space:nowrap;overflow:hidden;padding-bottom:2vw">Charissa</p>
+</footer>
+</div>
 </body>
 </html>
